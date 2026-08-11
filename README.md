@@ -2,6 +2,7 @@
 Projeto sobre o filme Seven - Os Sete Crimes Capitais
 
 **Aluno:** Maria Eduarda Nunes Coteco
+
 **Turma:** 1IG-DS
 
 **Data:** 11/08/2026
